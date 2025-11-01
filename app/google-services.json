@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "141182983389",
+    "project_id": "ruquiz-975e9",
+    "storage_bucket": "ruquiz-975e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141182983389:android:d6abe798f089d190004f34",
+        "android_client_info": {
+          "package_name": "com.example.ruquiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEYerCpHyKa10yy5362E8RJxgsJBSD_K0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
